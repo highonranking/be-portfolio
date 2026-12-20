@@ -25,6 +25,7 @@ const allowedOrigins = [
   process.env.FRONTEND_URL || '',
   'https://be-frontend.vercel.app',
   'https://www.abhinavdixit.com',
+  'https://cmd.abhinavdixit.com'
 ].filter(Boolean);
 
 const corsOptions: cors.CorsOptions = {
